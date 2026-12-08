@@ -82,6 +82,8 @@ class OrganizationalChartTest {
         insertAttribute("organizationalChartRoot", "name_fi", "Kaaviojuuri", null, null);
         insertAttribute("organizationalChartRoot", "name_en", "Chart root", null, null);
         insertAttribute("organizationalChartRoot", "name_sv", "Diagramrot", null, null);
+        insertAttribute("organizationalChartRoot", "kaavio_vari", "blue", null, null);
+        insertAttribute("organizationalChartRoot", "kaavio_jarjestys", "1", null, null);
         insertAttribute("organizationalChartChild", "name_fi", "Kaaviolapsi", today, today);
         insertAttribute("organizationalChartDatedNames", "name_fi", "Old name", null, yesterday);
         insertAttribute("organizationalChartDatedNames", "name_en", "Future name", tomorrow, null);
@@ -116,6 +118,8 @@ class OrganizationalChartTest {
         assertEquals("Kaaviojuuri", root.getNameFi());
         assertEquals("Chart root", root.getNameEn());
         assertEquals("Diagramrot", root.getNameSv());
+        assertEquals("blue", root.getColour());
+        assertEquals("1", root.getOrder());
 
         OrganizationalChart child = units.get("95000002");
         assertNotNull(child);
