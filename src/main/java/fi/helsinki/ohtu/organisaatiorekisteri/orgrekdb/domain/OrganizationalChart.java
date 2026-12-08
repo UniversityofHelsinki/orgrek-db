@@ -12,6 +12,10 @@ public class OrganizationalChart {
 
     private String nameSv;
 
+    private String colour;
+
+    private String order;
+
     private String parent;
 
     public String getUniqueId() {
@@ -52,6 +56,22 @@ public class OrganizationalChart {
 
     public void setNameSv(String nameSv) {
         this.nameSv = nameSv;
+    }
+
+    public String getColour() {
+        return colour;
+    }
+
+    public void setColour(String colour) {
+        this.colour = colour;
+    }
+
+    public String getOrder() {
+        return order;
+    }
+
+    public void setOrder(String order) {
+        this.order = order;
     }
 
     public String getParent() {
